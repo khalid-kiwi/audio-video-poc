@@ -1,0 +1,352 @@
+[
+  {
+    "parent_chunk_id": "chunk_1",
+    "child_chunk_id": "chunk_1_1",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project dependencies before the client review. Sophia: Thatï¿½s a great idea, we can finalize the updated timeline by tomorrow. (background noise: office chatter) | Video Description: A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background.",
+    "child_chunk_text": "Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project dependencies before the client review. Sophia: Thatï¿½s a great idea, we can finalize the updated timeline by tomorrow.",
+    "video_description": "A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_1",
+    "child_chunk_id": "chunk_1_2",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project dependencies before the client review. Sophia: Thatï¿½s a great idea, we can finalize the updated timeline by tomorrow. (background noise: office chatter) | Video Description: A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background.",
+    "child_chunk_text": "(background noise: office chatter)",
+    "video_description": "A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_2",
+    "child_chunk_id": "chunk_2_1",
+    "parent_chunk_text": "Audio Transcription: Priya: Letï¿½s schedule a follow-up meeting next week to review the progress. Raj: Sounds good, same time Thursday? Ava: Yes, that works. (background noise: cafeteria) | Video Description: A car driving on a highway with other vehicles visible in the distance and mountains in the background.",
+    "child_chunk_text": "Priya: Letï¿½s schedule a follow-up meeting next week to review the progress. Raj: Sounds good, same time Thursday?",
+    "video_description": "A car driving on a highway with other vehicles visible in the distance and mountains in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_2",
+    "child_chunk_id": "chunk_2_2",
+    "parent_chunk_text": "Audio Transcription: Priya: Letï¿½s schedule a follow-up meeting next week to review the progress. Raj: Sounds good, same time Thursday? Ava: Yes, that works. (background noise: cafeteria) | Video Description: A car driving on a highway with other vehicles visible in the distance and mountains in the background.",
+    "child_chunk_text": "Ava: Yes, that works. (background noise: cafeteria)",
+    "video_description": "A car driving on a highway with other vehicles visible in the distance and mountains in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_3",
+    "child_chunk_id": "chunk_3_1",
+    "parent_chunk_text": "Audio Transcription: Olivia: Iï¿½m impressed with the quality of your work. This exceeds our expectations. Omar: Thank you! It was truly a team effort. Emily: Letï¿½s document the improvements in Confluence. | Video Description: A person in a gym exercising on equipment with other people visible in the background.",
+    "child_chunk_text": "Olivia: Iï¿½m impressed with the quality of your work. This exceeds our expectations.",
+    "video_description": "A person in a gym exercising on equipment with other people visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_3",
+    "child_chunk_id": "chunk_3_2",
+    "parent_chunk_text": "Audio Transcription: Olivia: Iï¿½m impressed with the quality of your work. This exceeds our expectations. Omar: Thank you! It was truly a team effort. Emily: Letï¿½s document the improvements in Confluence. | Video Description: A person in a gym exercising on equipment with other people visible in the background.",
+    "child_chunk_text": "Omar: Thank you! It was truly a team effort. Emily: Letï¿½s document the improvements in Confluence.",
+    "video_description": "A person in a gym exercising on equipment with other people visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_4",
+    "child_chunk_id": "chunk_4_1",
+    "parent_chunk_text": "Audio Transcription: Nina: We should update our documentation to reflect these changes. Liam: Yes, Iï¿½ll handle it today. (background noise: echo) | Video Description: Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams.",
+    "child_chunk_text": "Nina: We should update our documentation to reflect these changes. Liam: Yes, Iï¿½ll handle it today.",
+    "video_description": "Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams."
+  },
+  {
+    "parent_chunk_id": "chunk_4",
+    "child_chunk_id": "chunk_4_2",
+    "parent_chunk_text": "Audio Transcription: Nina: We should update our documentation to reflect these changes. Liam: Yes, Iï¿½ll handle it today. (background noise: echo) | Video Description: Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams.",
+    "child_chunk_text": "(background noise: echo)",
+    "video_description": "Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams."
+  },
+  {
+    "parent_chunk_id": "chunk_5",
+    "child_chunk_id": "chunk_5_1",
+    "parent_chunk_text": "Audio Transcription: Emily: We need to improve our communication process. Letï¿½s discuss this further. Raj: Yes, maybe we can set up a Slack channel. | Video Description: A person at a checkout counter interacting with a cashier in what appears to be a retail store.",
+    "child_chunk_text": "Emily: We need to improve our communication process.",
+    "video_description": "A person at a checkout counter interacting with a cashier in what appears to be a retail store."
+  },
+  {
+    "parent_chunk_id": "chunk_5",
+    "child_chunk_id": "chunk_5_2",
+    "parent_chunk_text": "Audio Transcription: Emily: We need to improve our communication process. Letï¿½s discuss this further. Raj: Yes, maybe we can set up a Slack channel. | Video Description: A person at a checkout counter interacting with a cashier in what appears to be a retail store.",
+    "child_chunk_text": "Letï¿½s discuss this further. Raj: Yes, maybe we can set up a Slack channel.",
+    "video_description": "A person at a checkout counter interacting with a cashier in what appears to be a retail store."
+  },
+  {
+    "parent_chunk_id": "chunk_6",
+    "child_chunk_id": "chunk_6_1",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project timeline and ensure all deliverables are aligned. Sophia: Absolutely, we should verify dependencies before Friday. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria) | Video Description: A library scene with bookshelves and a person browsing books with a quiet studying atmosphere.",
+    "child_chunk_text": "Ava: Good morning, how are you doing today? Liam: Doing well, thanks!",
+    "video_description": "A library scene with bookshelves and a person browsing books with a quiet studying atmosphere."
+  },
+  {
+    "parent_chunk_id": "chunk_6",
+    "child_chunk_id": "chunk_6_2",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project timeline and ensure all deliverables are aligned. Sophia: Absolutely, we should verify dependencies before Friday. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria) | Video Description: A library scene with bookshelves and a person browsing books with a quiet studying atmosphere.",
+    "child_chunk_text": "Letï¿½s discuss the project timeline and ensure all deliverables are aligned. Sophia: Absolutely, we should verify dependencies before Friday. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria)",
+    "video_description": "A library scene with bookshelves and a person browsing books with a quiet studying atmosphere."
+  },
+  {
+    "parent_chunk_id": "chunk_7",
+    "child_chunk_id": "chunk_7_1",
+    "parent_chunk_text": "Audio Transcription: Olivia: Letï¿½s schedule a follow-up meeting next week to review the progress. Aanya: Perfect, Tuesday works best for me. Raj: Iï¿½ll book the room. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A dog running through a living room with a person sitting on a couch watching television in the background.",
+    "child_chunk_text": "Olivia: Letï¿½s schedule a follow-up meeting next week to review the progress. Aanya: Perfect, Tuesday works best for me. Raj: Iï¿½ll book the room.",
+    "video_description": "A dog running through a living room with a person sitting on a couch watching television in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_7",
+    "child_chunk_id": "chunk_7_2",
+    "parent_chunk_text": "Audio Transcription: Olivia: Letï¿½s schedule a follow-up meeting next week to review the progress. Aanya: Perfect, Tuesday works best for me. Raj: Iï¿½ll book the room. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A dog running through a living room with a person sitting on a couch watching television in the background.",
+    "child_chunk_text": "We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",
+    "video_description": "A dog running through a living room with a person sitting on a couch watching television in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_8",
+    "child_chunk_id": "chunk_8_1",
+    "parent_chunk_text": "Audio Transcription: Olivia: Iï¿½m impressed with the quality of your work. Jack: Thanks, it was a team effort. Nina: Letï¿½s include this example in the monthly highlights. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A meeting room with multiple people seated around a large conference table with laptops and notebooks.",
+    "child_chunk_text": "Olivia: Iï¿½m impressed with the quality of your work. Jack: Thanks, it was a team effort. Nina: Letï¿½s include this example in the monthly highlights.",
+    "video_description": "A meeting room with multiple people seated around a large conference table with laptops and notebooks."
+  },
+  {
+    "parent_chunk_id": "chunk_8",
+    "child_chunk_id": "chunk_8_2",
+    "parent_chunk_text": "Audio Transcription: Olivia: Iï¿½m impressed with the quality of your work. Jack: Thanks, it was a team effort. Nina: Letï¿½s include this example in the monthly highlights. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A meeting room with multiple people seated around a large conference table with laptops and notebooks.",
+    "child_chunk_text": "We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",
+    "video_description": "A meeting room with multiple people seated around a large conference table with laptops and notebooks."
+  },
+  {
+    "parent_chunk_id": "chunk_9",
+    "child_chunk_id": "chunk_9_1",
+    "parent_chunk_text": "Audio Transcription: Carlos: We should update our documentation to reflect these changes. Aanya: Yes, Iï¿½ll handle that today. Priya: Letï¿½s make sure we version-control all edits. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A person at an airport terminal with luggage, checking departure boards.",
+    "child_chunk_text": "Carlos: We should update our documentation to reflect these changes. Aanya: Yes, Iï¿½ll handle that today. Priya: Letï¿½s make sure we version-control all edits. We reviewed follow-up tasks, risk areas, and timelines in detail.",
+    "video_description": "A person at an airport terminal with luggage, checking departure boards."
+  },
+  {
+    "parent_chunk_id": "chunk_9",
+    "child_chunk_id": "chunk_9_2",
+    "parent_chunk_text": "Audio Transcription: Carlos: We should update our documentation to reflect these changes. Aanya: Yes, Iï¿½ll handle that today. Priya: Letï¿½s make sure we version-control all edits. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A person at an airport terminal with luggage, checking departure boards.",
+    "child_chunk_text": "The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",
+    "video_description": "A person at an airport terminal with luggage, checking departure boards."
+  },
+  {
+    "parent_chunk_id": "chunk_10",
+    "child_chunk_id": "chunk_10_1",
+    "parent_chunk_text": "Audio Transcription: Aanya: We need to improve our communication process. Raj: Maybe set up a shared Slack channel. Nina: Thatï¿½ll simplify follow-ups. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A woman in business attire walking through a modern office hallway with glass walls and contemporary art on the walls.",
+    "child_chunk_text": "Aanya: We need to improve our communication process. Raj: Maybe set up a shared Slack channel. Nina: Thatï¿½ll simplify follow-ups.",
+    "video_description": "A woman in business attire walking through a modern office hallway with glass walls and contemporary art on the walls."
+  },
+  {
+    "parent_chunk_id": "chunk_10",
+    "child_chunk_id": "chunk_10_2",
+    "parent_chunk_text": "Audio Transcription: Aanya: We need to improve our communication process. Raj: Maybe set up a shared Slack channel. Nina: Thatï¿½ll simplify follow-ups. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A woman in business attire walking through a modern office hallway with glass walls and contemporary art on the walls.",
+    "child_chunk_text": "We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",
+    "video_description": "A woman in business attire walking through a modern office hallway with glass walls and contemporary art on the walls."
+  },
+  {
+    "parent_chunk_id": "chunk_11",
+    "child_chunk_id": "chunk_11_1",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project timeline and check team dependencies. Priya: Sure, Iï¿½ll update the tracker after our sync. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: office chatter) | Video Description: A person jogging in a park with trees and grass visible in the background during daytime.",
+    "child_chunk_text": "Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project timeline and check team dependencies. Priya: Sure, Iï¿½ll update the tracker after our sync. We reviewed follow-up tasks, risk areas, and timelines in detail.",
+    "video_description": "A person jogging in a park with trees and grass visible in the background during daytime."
+  },
+  {
+    "parent_chunk_id": "chunk_11",
+    "child_chunk_id": "chunk_11_2",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Letï¿½s discuss the project timeline and check team dependencies. Priya: Sure, Iï¿½ll update the tracker after our sync. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: office chatter) | Video Description: A person jogging in a park with trees and grass visible in the background during daytime.",
+    "child_chunk_text": "The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: office chatter)",
+    "video_description": "A person jogging in a park with trees and grass visible in the background during daytime."
+  },
+  {
+    "parent_chunk_id": "chunk_12",
+    "child_chunk_id": "chunk_12_1",
+    "parent_chunk_text": "Audio Transcription: Raj: Letï¿½s schedule a follow-up meeting next week to review progress. Ethan: Tuesday works. Aanya: Iï¿½ll book the slot. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A restaurant kitchen scene with chefs preparing food and various cooking equipment visible.",
+    "child_chunk_text": "Raj: Letï¿½s schedule a follow-up meeting next week to review progress. Ethan: Tuesday works. Aanya: Iï¿½ll book the slot.",
+    "video_description": "A restaurant kitchen scene with chefs preparing food and various cooking equipment visible."
+  },
+  {
+    "parent_chunk_id": "chunk_12",
+    "child_chunk_id": "chunk_12_2",
+    "parent_chunk_text": "Audio Transcription: Raj: Letï¿½s schedule a follow-up meeting next week to review progress. Ethan: Tuesday works. Aanya: Iï¿½ll book the slot. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A restaurant kitchen scene with chefs preparing food and various cooking equipment visible.",
+    "child_chunk_text": "We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",
+    "video_description": "A restaurant kitchen scene with chefs preparing food and various cooking equipment visible."
+  },
+  {
+    "parent_chunk_id": "chunk_13",
+    "child_chunk_id": "chunk_13_1",
+    "parent_chunk_text": "Audio Transcription: Meera: Iï¿½m impressed with the quality of your work. Liam: Thanks! Everyone contributed equally. Olivia: Letï¿½s share results in the next town hall. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: Two people shaking hands in a professional office setting with a window overlooking a city skyline.",
+    "child_chunk_text": "Meera: Iï¿½m impressed with the quality of your work. Liam: Thanks!",
+    "video_description": "Two people shaking hands in a professional office setting with a window overlooking a city skyline."
+  },
+  {
+    "parent_chunk_id": "chunk_13",
+    "child_chunk_id": "chunk_13_2",
+    "parent_chunk_text": "Audio Transcription: Meera: Iï¿½m impressed with the quality of your work. Liam: Thanks! Everyone contributed equally. Olivia: Letï¿½s share results in the next town hall. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: Two people shaking hands in a professional office setting with a window overlooking a city skyline.",
+    "child_chunk_text": "Everyone contributed equally. Olivia: Letï¿½s share results in the next town hall. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",
+    "video_description": "Two people shaking hands in a professional office setting with a window overlooking a city skyline."
+  },
+  {
+    "parent_chunk_id": "chunk_14",
+    "child_chunk_id": "chunk_14_1",
+    "parent_chunk_text": "Audio Transcription: Nina: We should update our documentation to reflect these changes. Liam: Iï¿½ll create a Confluence page today. Aanya: Perfect, thatï¿½ll help new members onboard quickly. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria) | Video Description: An outdoor cafï¿½ scene with customers seated at tables, drinking beverages and conversing.",
+    "child_chunk_text": "Nina: We should update our documentation to reflect these changes. Liam: Iï¿½ll create a Confluence page today. Aanya: Perfect, thatï¿½ll help new members onboard quickly. We reviewed follow-up tasks, risk areas, and timelines in detail.",
+    "video_description": "An outdoor cafï¿½ scene with customers seated at tables, drinking beverages and conversing."
+  },
+  {
+    "parent_chunk_id": "chunk_14",
+    "child_chunk_id": "chunk_14_2",
+    "parent_chunk_text": "Audio Transcription: Nina: We should update our documentation to reflect these changes. Liam: Iï¿½ll create a Confluence page today. Aanya: Perfect, thatï¿½ll help new members onboard quickly. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria) | Video Description: An outdoor cafï¿½ scene with customers seated at tables, drinking beverages and conversing.",
+    "child_chunk_text": "The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria)",
+    "video_description": "An outdoor cafï¿½ scene with customers seated at tables, drinking beverages and conversing."
+  },
+  {
+    "parent_chunk_id": "chunk_15",
+    "child_chunk_id": "chunk_15_1",
+    "parent_chunk_text": "Audio Transcription: Olivia: We need to improve our communication process. Carlos: Maybe set up a daily sync. Liam: Thatï¿½ll help remove blockers. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A person in a home office setup with monitors, keyboard, and work materials organized on desk.",
+    "child_chunk_text": "Olivia: We need to improve our communication process. Carlos: Maybe set up a daily sync. Liam: Thatï¿½ll help remove blockers. We reviewed follow-up tasks, risk areas, and timelines in detail.",
+    "video_description": "A person in a home office setup with monitors, keyboard, and work materials organized on desk."
+  },
+  {
+    "parent_chunk_id": "chunk_15",
+    "child_chunk_id": "chunk_15_2",
+    "parent_chunk_text": "Audio Transcription: Olivia: We need to improve our communication process. Carlos: Maybe set up a daily sync. Liam: Thatï¿½ll help remove blockers. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. | Video Description: A person in a home office setup with monitors, keyboard, and work materials organized on desk.",
+    "child_chunk_text": "The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",
+    "video_description": "A person in a home office setup with monitors, keyboard, and work materials organized on desk."
+  },
+  {
+    "parent_chunk_id": "chunk_16",
+    "child_chunk_id": "chunk_16_1",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Letï¿½s go over the project timeline together. Sophia: Perfect, Iï¿½ll take notes for follow-up. We discussed all pending milestones, identified potential risks, and created an action plan for the next sprint. The meeting also focused on communication efficiency, workflow optimization, and maintaining team alignment. (background noise: echo) | Video Description: A person wearing casual clothes browsing products on shelves in a retail store environment.",
+    "child_chunk_text": "Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Letï¿½s go over the project timeline together. Sophia: Perfect, Iï¿½ll take notes for follow-up. We discussed all pending milestones, identified potential risks, and created an action plan for the next sprint. The meeting also focused on communication efficiency, workflow optimization, and maintaining team alignment.",
+    "video_description": "A person wearing casual clothes browsing products on shelves in a retail store environment."
+  },
+  {
+    "parent_chunk_id": "chunk_16",
+    "child_chunk_id": "chunk_16_2",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Letï¿½s go over the project timeline together. Sophia: Perfect, Iï¿½ll take notes for follow-up. We discussed all pending milestones, identified potential risks, and created an action plan for the next sprint. The meeting also focused on communication efficiency, workflow optimization, and maintaining team alignment. (background noise: echo) | Video Description: A person wearing casual clothes browsing products on shelves in a retail store environment.",
+    "child_chunk_text": "(background noise: echo)",
+    "video_description": "A person wearing casual clothes browsing products on shelves in a retail store environment."
+  },
+  {
+    "parent_chunk_id": "chunk_17",
+    "child_chunk_id": "chunk_17_1",
+    "parent_chunk_text": "Audio Transcription: Olivia: Letï¿½s schedule a follow-up meeting next week to review progress. Priya: Sounds good, midweek works best. Leo: Iï¿½ll prepare an agenda and share it. We confirmed action items, monitored dependencies, and validated key deliverables. The team also emphasized structured sprint reviews and maintaining accountability through weekly updates. | Video Description: A person working at a standing desk in a modern office space with large windows and natural light.",
+    "child_chunk_text": "Olivia: Letï¿½s schedule a follow-up meeting next week to review progress. Priya: Sounds good, midweek works best. Leo: Iï¿½ll prepare an agenda and share it.",
+    "video_description": "A person working at a standing desk in a modern office space with large windows and natural light."
+  },
+  {
+    "parent_chunk_id": "chunk_17",
+    "child_chunk_id": "chunk_17_2",
+    "parent_chunk_text": "Audio Transcription: Olivia: Letï¿½s schedule a follow-up meeting next week to review progress. Priya: Sounds good, midweek works best. Leo: Iï¿½ll prepare an agenda and share it. We confirmed action items, monitored dependencies, and validated key deliverables. The team also emphasized structured sprint reviews and maintaining accountability through weekly updates. | Video Description: A person working at a standing desk in a modern office space with large windows and natural light.",
+    "child_chunk_text": "We confirmed action items, monitored dependencies, and validated key deliverables. The team also emphasized structured sprint reviews and maintaining accountability through weekly updates.",
+    "video_description": "A person working at a standing desk in a modern office space with large windows and natural light."
+  },
+  {
+    "parent_chunk_id": "chunk_18",
+    "child_chunk_id": "chunk_18_1",
+    "parent_chunk_text": "Audio Transcription: Daniel: Iï¿½m impressed with the quality of your work. Arjun: Thanks, itï¿½s been a team effort. Olivia: Letï¿½s add this project to our success stories deck. We discussed documentation updates, design improvements, and shared learnings across teams. The focus was on fostering collaboration and ensuring knowledge transfer. (background noise: cafeteria) | Video Description: A busy street scene with pedestrians walking, storefronts visible, and urban environment.",
+    "child_chunk_text": "Daniel: Iï¿½m impressed with the quality of your work. Arjun: Thanks, itï¿½s been a team effort. Olivia: Letï¿½s add this project to our success stories deck. We discussed documentation updates, design improvements, and shared learnings across teams. The focus was on fostering collaboration and ensuring knowledge transfer.",
+    "video_description": "A busy street scene with pedestrians walking, storefronts visible, and urban environment."
+  },
+  {
+    "parent_chunk_id": "chunk_18",
+    "child_chunk_id": "chunk_18_2",
+    "parent_chunk_text": "Audio Transcription: Daniel: Iï¿½m impressed with the quality of your work. Arjun: Thanks, itï¿½s been a team effort. Olivia: Letï¿½s add this project to our success stories deck. We discussed documentation updates, design improvements, and shared learnings across teams. The focus was on fostering collaboration and ensuring knowledge transfer. (background noise: cafeteria) | Video Description: A busy street scene with pedestrians walking, storefronts visible, and urban environment.",
+    "child_chunk_text": "(background noise: cafeteria)",
+    "video_description": "A busy street scene with pedestrians walking, storefronts visible, and urban environment."
+  },
+  {
+    "parent_chunk_id": "chunk_19",
+    "child_chunk_id": "chunk_19_1",
+    "parent_chunk_text": "Audio Transcription: Priya: We should update our documentation to reflect these changes. Arjun: Noted, Iï¿½ll revise the pages tonight. Ethan: Thatï¿½ll ensure compliance. We standardized content formats, improved tagging for faster access, and scheduled periodic documentation audits. The team also discussed onboarding updates and training material integration. | Video Description: A kitchen scene with someone preparing food at the counter, refrigerator and cooking utensils visible.",
+    "child_chunk_text": "Priya: We should update our documentation to reflect these changes. Arjun: Noted, Iï¿½ll revise the pages tonight. Ethan: Thatï¿½ll ensure compliance.",
+    "video_description": "A kitchen scene with someone preparing food at the counter, refrigerator and cooking utensils visible."
+  },
+  {
+    "parent_chunk_id": "chunk_19",
+    "child_chunk_id": "chunk_19_2",
+    "parent_chunk_text": "Audio Transcription: Priya: We should update our documentation to reflect these changes. Arjun: Noted, Iï¿½ll revise the pages tonight. Ethan: Thatï¿½ll ensure compliance. We standardized content formats, improved tagging for faster access, and scheduled periodic documentation audits. The team also discussed onboarding updates and training material integration. | Video Description: A kitchen scene with someone preparing food at the counter, refrigerator and cooking utensils visible.",
+    "child_chunk_text": "We standardized content formats, improved tagging for faster access, and scheduled periodic documentation audits. The team also discussed onboarding updates and training material integration.",
+    "video_description": "A kitchen scene with someone preparing food at the counter, refrigerator and cooking utensils visible."
+  },
+  {
+    "parent_chunk_id": "chunk_20",
+    "child_chunk_id": "chunk_20_1",
+    "parent_chunk_text": "Audio Transcription: Olivia: We need to improve our communication process. Daniel: Agreed, misalignments caused delays. Aanya: Letï¿½s propose a shared update channel. We identified bottlenecks, refined workflow documentation, and created a cross-functional communication board. The discussion also included feedback loops and reporting cadence. | Video Description: A retail store with rows of shelves displaying various products and customers browsing.",
+    "child_chunk_text": "Olivia: We need to improve our communication process. Daniel: Agreed, misalignments caused delays. Aanya: Letï¿½s propose a shared update channel.",
+    "video_description": "A retail store with rows of shelves displaying various products and customers browsing."
+  },
+  {
+    "parent_chunk_id": "chunk_20",
+    "child_chunk_id": "chunk_20_2",
+    "parent_chunk_text": "Audio Transcription: Olivia: We need to improve our communication process. Daniel: Agreed, misalignments caused delays. Aanya: Letï¿½s propose a shared update channel. We identified bottlenecks, refined workflow documentation, and created a cross-functional communication board. The discussion also included feedback loops and reporting cadence. | Video Description: A retail store with rows of shelves displaying various products and customers browsing.",
+    "child_chunk_text": "We identified bottlenecks, refined workflow documentation, and created a cross-functional communication board. The discussion also included feedback loops and reporting cadence.",
+    "video_description": "A retail store with rows of shelves displaying various products and customers browsing."
+  },
+  {
+    "parent_chunk_id": "chunk_21",
+    "child_chunk_id": "chunk_21_1",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Letï¿½s review the project timeline and identify any blockers. Priya: Perfect, Iï¿½ll update the task tracker. We walked through the milestone chart, adjusted sprint allocations, and defined QA checkpoints. The meeting also focused on improving inter-team communication and weekly progress updates. (background noise: office chatter) | Video Description: A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background.",
+    "child_chunk_text": "Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Letï¿½s review the project timeline and identify any blockers. Priya: Perfect, Iï¿½ll update the task tracker. We walked through the milestone chart, adjusted sprint allocations, and defined QA checkpoints.",
+    "video_description": "A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_21",
+    "child_chunk_id": "chunk_21_2",
+    "parent_chunk_text": "Audio Transcription: Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Letï¿½s review the project timeline and identify any blockers. Priya: Perfect, Iï¿½ll update the task tracker. We walked through the milestone chart, adjusted sprint allocations, and defined QA checkpoints. The meeting also focused on improving inter-team communication and weekly progress updates. (background noise: office chatter) | Video Description: A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background.",
+    "child_chunk_text": "The meeting also focused on improving inter-team communication and weekly progress updates. (background noise: office chatter)",
+    "video_description": "A person wearing a blue shirt sitting at a desk working on a laptop. Papers and office supplies visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_22",
+    "child_chunk_id": "chunk_22_1",
+    "parent_chunk_text": "Audio Transcription: Ethan: Letï¿½s schedule a follow-up meeting next week to review progress. Meera: Sounds good, Tuesday works for me. Maya: Iï¿½ll book the conference room. We set the agenda for updates, feedback review, and backlog refinement. The conversation also included status tracking, time allocation, and next milestone delivery. | Video Description: A car driving on a highway with other vehicles visible in the distance and mountains in the background.",
+    "child_chunk_text": "Ethan: Letï¿½s schedule a follow-up meeting next week to review progress. Meera: Sounds good, Tuesday works for me. Maya: Iï¿½ll book the conference room.",
+    "video_description": "A car driving on a highway with other vehicles visible in the distance and mountains in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_22",
+    "child_chunk_id": "chunk_22_2",
+    "parent_chunk_text": "Audio Transcription: Ethan: Letï¿½s schedule a follow-up meeting next week to review progress. Meera: Sounds good, Tuesday works for me. Maya: Iï¿½ll book the conference room. We set the agenda for updates, feedback review, and backlog refinement. The conversation also included status tracking, time allocation, and next milestone delivery. | Video Description: A car driving on a highway with other vehicles visible in the distance and mountains in the background.",
+    "child_chunk_text": "We set the agenda for updates, feedback review, and backlog refinement. The conversation also included status tracking, time allocation, and next milestone delivery.",
+    "video_description": "A car driving on a highway with other vehicles visible in the distance and mountains in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_23",
+    "child_chunk_id": "chunk_23_1",
+    "parent_chunk_text": "Audio Transcription: Olivia: Iï¿½m impressed with the quality of your work. Ethan: Thanks! The consistency this quarter is excellent. Aanya: Letï¿½s showcase this in our next leadership update. We reflected on operational efficiency, process adherence, and customer satisfaction outcomes. The discussion included mentorship initiatives and recognition plans. | Video Description: A person in a gym exercising on equipment with other people visible in the background.",
+    "child_chunk_text": "Olivia: Iï¿½m impressed with the quality of your work. Ethan: Thanks!",
+    "video_description": "A person in a gym exercising on equipment with other people visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_23",
+    "child_chunk_id": "chunk_23_2",
+    "parent_chunk_text": "Audio Transcription: Olivia: Iï¿½m impressed with the quality of your work. Ethan: Thanks! The consistency this quarter is excellent. Aanya: Letï¿½s showcase this in our next leadership update. We reflected on operational efficiency, process adherence, and customer satisfaction outcomes. The discussion included mentorship initiatives and recognition plans. | Video Description: A person in a gym exercising on equipment with other people visible in the background.",
+    "child_chunk_text": "The consistency this quarter is excellent. Aanya: Letï¿½s showcase this in our next leadership update. We reflected on operational efficiency, process adherence, and customer satisfaction outcomes. The discussion included mentorship initiatives and recognition plans.",
+    "video_description": "A person in a gym exercising on equipment with other people visible in the background."
+  },
+  {
+    "parent_chunk_id": "chunk_24",
+    "child_chunk_id": "chunk_24_1",
+    "parent_chunk_text": "Audio Transcription: Ethan: We should update our documentation to reflect these changes. Raj: Agreed ï¿½ Iï¿½ll assign updates today. Olivia: Letï¿½s also include new API references. We audited outdated sections, reformatted style guides, and improved internal linking. The team also proposed automated doc verification scripts. | Video Description: Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams.",
+    "child_chunk_text": "Ethan: We should update our documentation to reflect these changes. Raj: Agreed ï¿½ Iï¿½ll assign updates today. Olivia: Letï¿½s also include new API references.",
+    "video_description": "Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams."
+  },
+  {
+    "parent_chunk_id": "chunk_24",
+    "child_chunk_id": "chunk_24_2",
+    "parent_chunk_text": "Audio Transcription: Ethan: We should update our documentation to reflect these changes. Raj: Agreed ï¿½ Iï¿½ll assign updates today. Olivia: Letï¿½s also include new API references. We audited outdated sections, reformatted style guides, and improved internal linking. The team also proposed automated doc verification scripts. | Video Description: Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams.",
+    "child_chunk_text": "We audited outdated sections, reformatted style guides, and improved internal linking. The team also proposed automated doc verification scripts.",
+    "video_description": "Multiple people in a conference room standing around a whiteboard discussing a project plan and drawing diagrams."
+  },
+  {
+    "parent_chunk_id": "chunk_25",
+    "child_chunk_id": "chunk_25_1",
+    "parent_chunk_text": "Audio Transcription: Priya: We need to improve our communication process. Liam: Yes, async updates might help. Maya: Letï¿½s establish a structured feedback loop. We identified communication gaps, standardized daily stand-ups, and implemented cross-functional reporting. The meeting concluded with timeline synchronization plans and shared dashboards. | Video Description: A person at a checkout counter interacting with a cashier in what appears to be a retail store.",
+    "child_chunk_text": "Priya: We need to improve our communication process. Liam: Yes, async updates might help.",
+    "video_description": "A person at a checkout counter interacting with a cashier in what appears to be a retail store."
+  },
+  {
+    "parent_chunk_id": "chunk_25",
+    "child_chunk_id": "chunk_25_2",
+    "parent_chunk_text": "Audio Transcription: Priya: We need to improve our communication process. Liam: Yes, async updates might help. Maya: Letï¿½s establish a structured feedback loop. We identified communication gaps, standardized daily stand-ups, and implemented cross-functional reporting. The meeting concluded with timeline synchronization plans and shared dashboards. | Video Description: A person at a checkout counter interacting with a cashier in what appears to be a retail store.",
+    "child_chunk_text": "Maya: Letï¿½s establish a structured feedback loop. We identified communication gaps, standardized daily stand-ups, and implemented cross-functional reporting. The meeting concluded with timeline synchronization plans and shared dashboards.",
+    "video_description": "A person at a checkout counter interacting with a cashier in what appears to be a retail store."
+  }
+]

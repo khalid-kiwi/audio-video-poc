@@ -1,0 +1,656 @@
+id,datetime,user_id,device_id,location,transcription,duration_ms,speaker_count,confidence_score,format
+audio_0000,2023-10-31T16:00:00.000Z,user_emp_001,mic_000,Office_Floor_1_Zone_A,"Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Let�s discuss the project dependencies before the client review. Sophia: That�s a great idea, we can finalize the updated timeline by tomorrow. (background noise: office chatter)",7097.98,3,0.94,transcribed_text
+audio_0001,2023-10-31T16:00:07.000Z,user_emp_002,mic_001,Office_Floor_1_Zone_B,"Noah: The quarterly results look promising. Priya: Yes, our sales increased by 15% since last month, thanks to the new pricing strategy. Carlos: Let�s emphasize this growth in our upcoming client call.",7011.078,3,0.95,transcribed_text
+audio_0002,2023-10-31T16:00:14.000Z,user_emp_003,mic_002,Office_Floor_2_Zone_A,"Emily: Can you please send me the presentation file before the meeting starts? Daniel: Sure, I�ll upload it to the shared drive today. Olivia: Perfect, that�ll help everyone review it beforehand.",8075.698,2,0.88,transcribed_text
+audio_0003,2023-10-31T16:00:21.000Z,user_emp_004,mic_000,Conference_Room_101,"Arjun: I think we should consider implementing this feature in the next sprint. Sara: I agree, the timeline looks feasible. Ethan: Let�s verify dependencies first with the backend team.",6882.546,2,0.88,transcribed_text
+audio_0004,2023-10-31T16:00:28.000Z,user_emp_005,mic_001,Conference_Room_201,"Maya: Thank you for your hard work on this. The team really appreciates your contribution. Leo: You�re welcome, everyone played their part. Zara: Let�s keep the same momentum next week.",6581.123,2,0.91,transcribed_text
+audio_0005,2023-10-31T16:00:35.000Z,user_emp_001,mic_002,Cafeteria,"Priya: Let�s schedule a follow-up meeting next week to review the progress. Raj: Sounds good, same time Thursday? Ava: Yes, that works. (background noise: cafeteria)",6551.488,3,0.95,transcribed_text
+audio_0006,2023-10-31T16:00:42.000Z,user_emp_002,mic_000,Lobby,Daniel: The client feedback has been very positive overall. Carlos: That�s encouraging � they even want to expand our partnership. Emily: We should start preparing a proposal for Phase 2.,9093.649,2,0.88,transcribed_text
+audio_0007,2023-10-31T16:00:49.000Z,user_emp_003,mic_001,Parking_Lot_A,"Ethan: I noticed some issues with the deployment. Meera: Yes, some endpoints are still returning errors. Arjun: Let�s push a patch tonight and re-test. (background noise: traffic)",8983.008,1,0.9,transcribed_text
+audio_0008,2023-10-31T16:00:56.000Z,user_emp_004,mic_002,Warehouse_Zone_1,"Aanya: Great presentation! Your analysis of the market trends was very insightful. Lucas: Thanks, I�ll add the comparison slides too. Priya: Perfect, that�ll complete the deck.",9913.471,2,0.97,transcribed_text
+audio_0009,2023-10-31T16:01:03.000Z,user_emp_005,mic_000,Warehouse_Zone_2,"Jack: We need to reduce costs in this area. Nina: Agreed, maybe we can optimize vendor usage. Ravi: I�ll check last quarter�s spend report.",9288.224,1,0.93,transcribed_text
+audio_0010,2023-10-31T16:01:10.000Z,user_emp_001,mic_001,Retail_Store_Main,Olivia: I�m impressed with the quality of your work. This exceeds our expectations. Omar: Thank you! It was truly a team effort. Emily: Let�s document the improvements in Confluence.,9250.483,2,0.96,transcribed_text
+audio_0011,2023-10-31T16:01:17.000Z,user_emp_002,mic_002,Retail_Store_Checkout,"Carlos: Let�s brainstorm some ideas for the new marketing campaign. Sophia: Maybe focus on storytelling through customer impact. Zara: Yes, that�ll make our message more human.",7299.127,1,0.89,transcribed_text
+audio_0012,2023-10-31T16:01:24.000Z,user_emp_003,mic_000,Kitchen_Area,Daniel: The API integration is complete. Testing should begin tomorrow. Aanya: Awesome! Let�s schedule an automation run for morning.,6419.896,2,0.98,transcribed_text
+audio_0013,2023-10-31T16:01:31.000Z,user_emp_004,mic_001,Hallway_Section_1,"Arjun: I have some concerns about the timeline. Meera: Same here, we might need an extra sprint. Olivia: Let�s flag this to product early.",7593.662,1,0.87,transcribed_text
+audio_0014,2023-10-31T16:01:38.000Z,user_emp_005,mic_002,Hallway_Section_2,Priya: Excellent job on the client call. They seemed very satisfied with your explanation. Ethan: Appreciate it! Let�s send them a summary note by EOD.,9596.861,3,0.86,transcribed_text
+audio_0015,2023-10-31T16:01:45.000Z,user_emp_001,mic_000,Restroom_Floor_1,"Nina: We should update our documentation to reflect these changes. Liam: Yes, I�ll handle it today. (background noise: echo)",8359.288,1,0.89,transcribed_text
+audio_0016,2023-10-31T16:01:52.000Z,user_emp_002,mic_001,Loading_Dock,"Leo: The performance metrics look good. Zara: Perfect, we�re on track to meet our targets. Arjun: Let�s keep monitoring weekly.",6625.185,3,0.96,transcribed_text
+audio_0017,2023-10-31T16:01:59.000Z,user_emp_003,mic_002,Server_Room,"Ethan: Can you provide a detailed breakdown of the budget allocation? Meera: Yes, I�ll attach it in the shared report.",8380.099,1,0.95,transcribed_text
+audio_0018,2023-10-31T16:02:06.000Z,user_emp_004,mic_000,Gym_Area_1,"Priya: I suggest we have a team meeting to align on the priorities. Carlos: Great idea, let�s add that to tomorrow�s agenda.",7313.95,1,0.88,transcribed_text
+audio_0019,2023-10-31T16:02:13.000Z,user_emp_005,mic_001,Outdoor_Entrance,Aanya: The system is performing better than expected. No issues reported so far. Noah: That�s excellent news! (background noise: traffic),9138.508,1,0.88,transcribed_text
+audio_0020,2023-10-31T16:02:20.000Z,user_emp_001,mic_002,Office_Floor_1_Zone_A,"Emily: We need to improve our communication process. Let�s discuss this further. Raj: Yes, maybe we can set up a Slack channel.",8611.152,3,0.96,transcribed_text
+audio_0021,2023-10-31T16:02:27.000Z,user_emp_002,mic_000,Office_Floor_1_Zone_B,Zara: Thank you for taking the initiative on this project. Your leadership has been invaluable. Daniel: Appreciate that! Let�s debrief next Monday.,6343.291,2,0.89,transcribed_text
+audio_0022,2023-10-31T16:02:34.000Z,user_emp_003,mic_001,Office_Floor_2_Zone_A,Arjun: I have a few suggestions to optimize the current workflow. Nina: Go ahead � we�ll review them in the sync.,7526.968,1,0.99,transcribed_text
+audio_0023,2023-10-31T16:02:41.000Z,user_emp_004,mic_002,Conference_Room_101,"Sophia: The customer feedback indicates we need to make some adjustments. Liam: Yes, I�ll summarize them for the design review.",7783.124,1,0.97,transcribed_text
+audio_0024,2023-10-31T16:02:48.000Z,user_emp_005,mic_000,Conference_Room_201,"Maya: Let me know if you need any additional resources for this task. Carlos: Sure, I�ll reach out if required.",9805.546,2,0.94,transcribed_text
+audio_0025,2023-10-31T16:02:55.000Z,user_emp_001,mic_001,Cafeteria,"Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Let�s discuss the project timeline and ensure all deliverables are aligned. Sophia: Absolutely, we should verify dependencies before Friday. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria)",7420.472,3,0.85,transcribed_text
+audio_0026,2023-10-31T16:03:02.000Z,user_emp_002,mic_002,Lobby,"Noah: The quarterly results look promising. Priya: Yes, our sales have increased by 15% compared to last month. Carlos: We should share this update with leadership in tomorrow�s sync. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6236.189,1,0.94,transcribed_text
+audio_0027,2023-10-31T16:03:09.000Z,user_emp_003,mic_000,Parking_Lot_A,"Emily: Can you please send me the presentation file before the meeting starts? Daniel: Sure, I�ll share the deck today. Zara: That�ll help everyone prepare ahead of time. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8542.818,2,0.96,transcribed_text
+audio_0028,2023-10-31T16:03:16.000Z,user_emp_004,mic_001,Warehouse_Zone_1,"Arjun: I think we should consider implementing this feature in the next sprint. Meera: That sounds good, the backlog is ready. Olivia: Let�s confirm with QA before planning. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9578.687,2,0.9,transcribed_text
+audio_0029,2023-10-31T16:03:23.000Z,user_emp_005,mic_002,Warehouse_Zone_2,"Ethan: Thank you for your hard work on this. Maya: The team really appreciates your contribution. Ravi: Great effort everyone, let�s maintain this pace. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7509.468,2,0.94,transcribed_text
+audio_0030,2023-10-31T16:03:30.000Z,user_emp_001,mic_000,Retail_Store_Main,"Olivia: Let�s schedule a follow-up meeting next week to review the progress. Aanya: Perfect, Tuesday works best for me. Raj: I�ll book the room. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9676.621,1,0.85,transcribed_text
+audio_0031,2023-10-31T16:03:37.000Z,user_emp_002,mic_001,Retail_Store_Checkout,"Sophia: The client feedback has been very positive overall. Carlos: That�s encouraging, they�re even expanding our partnership. Nina: Let�s prepare a proposal for Phase 2. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9111.269,2,0.94,transcribed_text
+audio_0032,2023-10-31T16:03:44.000Z,user_emp_003,mic_002,Kitchen_Area,"Priya: I noticed some issues with the deployment. Ethan: Yes, one endpoint is still failing intermittently. Arjun: Let�s patch and re-run the tests before tomorrow. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6465.69,1,0.97,transcribed_text
+audio_0033,2023-10-31T16:03:51.000Z,user_emp_004,mic_000,Hallway_Section_1,"Lucas: Great presentation! Your analysis of the market trends was very insightful. Aanya: Thanks! I�ll add more comparison charts next time. Emily: That�ll make the insights even stronger. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9976.471,2,0.88,transcribed_text
+audio_0034,2023-10-31T16:03:58.000Z,user_emp_005,mic_001,Hallway_Section_2,"Daniel: We need to reduce costs in this area. Meera: Agreed, maybe we can renegotiate supplier terms. Liam: I�ll prepare the summary of current spend. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: echo)",9990.543,1,0.96,transcribed_text
+audio_0035,2023-10-31T16:04:05.000Z,user_emp_001,mic_002,Restroom_Floor_1,"Olivia: I�m impressed with the quality of your work. Jack: Thanks, it was a team effort. Nina: Let�s include this example in the monthly highlights. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8193.965,2,0.85,transcribed_text
+audio_0036,2023-10-31T16:04:12.000Z,user_emp_002,mic_000,Loading_Dock,"Raj: Let�s brainstorm some ideas for the new marketing campaign. Zara: We could focus on customer success stories. Leo: That�s a great idea! Let�s gather testimonials from last quarter. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8455.537,3,0.91,transcribed_text
+audio_0037,2023-10-31T16:04:19.000Z,user_emp_003,mic_001,Server_Room,"Ethan: The API integration is complete. Sophia: Testing will begin tomorrow morning. Priya: Great, I�ll review the test plan before kickoff. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7881.39,2,0.96,transcribed_text
+audio_0038,2023-10-31T16:04:26.000Z,user_emp_004,mic_002,Gym_Area_1,"Daniel: I have some concerns about the timeline. Aanya: Let�s check with product before confirming the new date. Ravi: That�s wise, better to validate before committing. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: AC hum)",7108.818,1,0.86,transcribed_text
+audio_0039,2023-10-31T16:04:33.000Z,user_emp_005,mic_000,Outdoor_Entrance,"Maya: Excellent job on the client call. Olivia: They seemed very satisfied with your explanation. Leo: Let�s send a summary note with action items today. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8518.932,2,0.99,transcribed_text
+audio_0040,2023-10-31T16:04:40.000Z,user_emp_001,mic_001,Office_Floor_1_Zone_A,"Carlos: We should update our documentation to reflect these changes. Aanya: Yes, I�ll handle that today. Priya: Let�s make sure we version-control all edits. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7517.239,3,0.9,transcribed_text
+audio_0041,2023-10-31T16:04:47.000Z,user_emp_002,mic_002,Office_Floor_1_Zone_B,"Emily: The performance metrics look good. Zara: We�re on track to hit our quarterly goals. Meera: Let�s share the report with leadership. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7481.313,3,0.86,transcribed_text
+audio_0042,2023-10-31T16:04:54.000Z,user_emp_003,mic_000,Office_Floor_2_Zone_A,"Raj: Can you provide a detailed breakdown of the budget allocation? Nina: Yes, I�ll prepare a summary this evening. Daniel: Perfect, that�ll help during review. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9737.872,3,0.97,transcribed_text
+audio_0043,2023-10-31T16:05:01.000Z,user_emp_004,mic_001,Conference_Room_101,"Priya: I suggest we have a team meeting to align on the priorities. Ethan: Good idea, that�ll help everyone stay synced. Liam: I�ll draft the agenda. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7434.414,1,0.96,transcribed_text
+audio_0044,2023-10-31T16:05:08.000Z,user_emp_005,mic_002,Conference_Room_201,"Arjun: The system is performing better than expected. Carlos: No issues so far. Emily: Let�s continue tracking KPIs daily. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7309.436,1,0.99,transcribed_text
+audio_0045,2023-10-31T16:05:15.000Z,user_emp_001,mic_000,Cafeteria,"Aanya: We need to improve our communication process. Raj: Maybe set up a shared Slack channel. Nina: That�ll simplify follow-ups. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6750.216,1,0.96,transcribed_text
+audio_0046,2023-10-31T16:05:22.000Z,user_emp_002,mic_001,Lobby,"Liam: Thank you for taking the initiative on this project. Olivia: Your leadership has been invaluable. Zara: Let�s share this update in next week�s town hall. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9593.009,2,0.94,transcribed_text
+audio_0047,2023-10-31T16:05:29.000Z,user_emp_003,mic_002,Parking_Lot_A,"Noah: I have a few suggestions to optimize the current workflow. Maya: Let�s hear them. Jack: Maybe automate status updates to save time. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: traffic)",7132.741,1,0.97,transcribed_text
+audio_0048,2023-10-31T16:05:36.000Z,user_emp_004,mic_000,Warehouse_Zone_1,"Ethan: The customer feedback indicates we need to make some adjustments. Priya: I�ll summarize the main points. Arjun: Great, we�ll address them in the next release. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9089.451,3,0.92,transcribed_text
+audio_0049,2023-10-31T16:05:43.000Z,user_emp_005,mic_001,Warehouse_Zone_2,"Olivia: Let me know if you need any additional resources for this task. Carlos: Sure, I�ll ping you if anything comes up. Raj: Thanks, that�ll help us stay efficient. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8221.524,2,0.85,transcribed_text
+audio_0050,2023-10-31T16:05:50.000Z,user_emp_001,mic_002,Retail_Store_Main,"Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Let�s discuss the project timeline and check team dependencies. Priya: Sure, I�ll update the tracker after our sync. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: office chatter)",9545.437,3,0.9,transcribed_text
+audio_0051,2023-10-31T16:05:57.000Z,user_emp_002,mic_000,Retail_Store_Checkout,"Noah: The quarterly results look promising. Carlos: Yes, sales have gone up 15% from last month. Maya: That�s great, let�s include visuals for tomorrow�s report. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7862.113,2,0.94,transcribed_text
+audio_0052,2023-10-31T16:06:04.000Z,user_emp_003,mic_001,Kitchen_Area,"Emily: Can you please send me the presentation file before the meeting starts? Arjun: Sure, uploading it now. Sophia: Great, this will help us align on the narrative. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8760.085,3,0.86,transcribed_text
+audio_0053,2023-10-31T16:06:11.000Z,user_emp_004,mic_002,Hallway_Section_1,"Daniel: I think we should consider implementing this feature in the next sprint. Olivia: Agreed, it aligns with user feedback. Zara: Let�s confirm resources with the tech team. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7910,1,0.89,transcribed_text
+audio_0054,2023-10-31T16:06:18.000Z,user_emp_005,mic_000,Hallway_Section_2,"Priya: Thank you for your hard work on this. Liam: The team really appreciates your effort. Nina: Let�s celebrate small wins at Friday�s review. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6993.851,1,0.92,transcribed_text
+audio_0055,2023-10-31T16:06:25.000Z,user_emp_001,mic_001,Restroom_Floor_1,"Raj: Let�s schedule a follow-up meeting next week to review progress. Ethan: Tuesday works. Aanya: I�ll book the slot. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9553.922,1,0.91,transcribed_text
+audio_0056,2023-10-31T16:06:32.000Z,user_emp_002,mic_002,Loading_Dock,"Leo: The client feedback has been very positive overall. Olivia: They want to expand our partnership. Arjun: Perfect � we�ll propose additional modules. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7749.207,2,0.9,transcribed_text
+audio_0057,2023-10-31T16:06:39.000Z,user_emp_003,mic_000,Server_Room,"Carlos: I noticed some issues with the deployment. Ethan: Yes, one API endpoint is still unstable. Maya: Let�s re-run regression tonight. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7268.811,2,0.87,transcribed_text
+audio_0058,2023-10-31T16:06:46.000Z,user_emp_004,mic_001,Gym_Area_1,"Arjun: Great presentation! Your analysis of the market trends was spot-on. Zara: Thanks, I used data from the last two quarters. Priya: Let�s refine visuals for clarity. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9930.773,3,0.91,transcribed_text
+audio_0059,2023-10-31T16:06:53.000Z,user_emp_005,mic_002,Outdoor_Entrance,"Ethan: We need to reduce costs in this area. Emily: Maybe negotiate new vendor terms. Raj: I�ll analyze recurring expenses. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: traffic)",6550.162,1,0.94,transcribed_text
+audio_0060,2023-10-31T16:07:00.000Z,user_emp_001,mic_000,Office_Floor_1_Zone_A,"Meera: I�m impressed with the quality of your work. Liam: Thanks! Everyone contributed equally. Olivia: Let�s share results in the next town hall. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8863.423,2,0.88,transcribed_text
+audio_0061,2023-10-31T16:07:07.000Z,user_emp_002,mic_001,Office_Floor_1_Zone_B,"Daniel: Let�s brainstorm some ideas for the new marketing campaign. Maya: We could target college communities. Nina: That would boost engagement. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9648.532,1,0.98,transcribed_text
+audio_0062,2023-10-31T16:07:14.000Z,user_emp_003,mic_002,Office_Floor_2_Zone_A,"Aanya: The API integration is complete. Carlos: Testing will begin tomorrow. Sophia: I�ll monitor logs during the first run. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6226.6,1,0.87,transcribed_text
+audio_0063,2023-10-31T16:07:21.000Z,user_emp_004,mic_000,Conference_Room_101,"Ethan: I have some concerns about the timeline. Priya: Let�s re-evaluate dependencies. Raj: I�ll ping the QA lead. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6372.237,2,0.92,transcribed_text
+audio_0064,2023-10-31T16:07:28.000Z,user_emp_005,mic_001,Conference_Room_201,"Olivia: Excellent job on the client call. Meera: They seemed pleased with our response. Arjun: Let�s send a recap email. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9102.813,3,0.92,transcribed_text
+audio_0065,2023-10-31T16:07:35.000Z,user_emp_001,mic_002,Cafeteria,"Nina: We should update our documentation to reflect these changes. Liam: I�ll create a Confluence page today. Aanya: Perfect, that�ll help new members onboard quickly. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone. (background noise: cafeteria)",7465.913,3,0.97,transcribed_text
+audio_0066,2023-10-31T16:07:42.000Z,user_emp_002,mic_000,Lobby,"Carlos: The performance metrics look good. Zara: We�re on track to meet targets. Emily: Let�s include visual dashboards next time. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9452.922,2,0.87,transcribed_text
+audio_0067,2023-10-31T16:07:49.000Z,user_emp_003,mic_001,Parking_Lot_A,"Leo: Can you provide a detailed breakdown of the budget allocation? Raj: Yes, I�ll share a spreadsheet by EOD. Sophia: Great, that�ll help us finalize planning. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6654.326,2,0.97,transcribed_text
+audio_0068,2023-10-31T16:07:56.000Z,user_emp_004,mic_002,Warehouse_Zone_1,"Ethan: I suggest we have a team meeting to align on priorities. Arjun: That�s helpful. Maya: I�ll prepare the discussion doc. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",7423.88,1,0.94,transcribed_text
+audio_0069,2023-10-31T16:08:03.000Z,user_emp_005,mic_000,Warehouse_Zone_2,"Aanya: The system is performing better than expected. Daniel: No issues reported this week. Nina: Great � let�s document key metrics. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9054.194,2,0.92,transcribed_text
+audio_0070,2023-10-31T16:08:10.000Z,user_emp_001,mic_001,Retail_Store_Main,"Olivia: We need to improve our communication process. Carlos: Maybe set up a daily sync. Liam: That�ll help remove blockers. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8439.592,3,0.97,transcribed_text
+audio_0071,2023-10-31T16:08:17.000Z,user_emp_002,mic_002,Retail_Store_Checkout,"Meera: Thank you for taking the initiative on this project. Arjun: Your leadership was instrumental. Zara: Let�s replicate this approach for the next campaign. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",6397.174,1,0.97,transcribed_text
+audio_0072,2023-10-31T16:08:24.000Z,user_emp_003,mic_000,Kitchen_Area,"Raj: I have a few suggestions to optimize workflow. Maya: Go ahead, let�s hear them. Ethan: Automating this step will save time. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8172.17,1,0.96,transcribed_text
+audio_0073,2023-10-31T16:08:31.000Z,user_emp_004,mic_001,Hallway_Section_1,"Liam: The customer feedback indicates we need to make adjustments. Priya: Let�s document key points and prioritize fixes. Aanya: I�ll lead the QA review. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",9896.761,2,0.88,transcribed_text
+audio_0074,2023-10-31T16:08:38.000Z,user_emp_005,mic_002,Hallway_Section_2,"Olivia: Let me know if you need any additional resources. Daniel: Sure, I�ll reach out if needed. Leo: Thanks, that helps us move faster. We reviewed follow-up tasks, risk areas, and timelines in detail. The discussion also covered resource allocation, coordination with other teams, and setting clear success metrics for the next milestone.",8026.317,1,0.9,transcribed_text
+audio_0075,2023-10-31T16:08:45.000Z,user_emp_001,mic_000,Restroom_Floor_1,"Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Let�s go over the project timeline together. Sophia: Perfect, I�ll take notes for follow-up. We discussed all pending milestones, identified potential risks, and created an action plan for the next sprint. The meeting also focused on communication efficiency, workflow optimization, and maintaining team alignment. (background noise: echo)",9600.403,3,0.93,transcribed_text
+audio_0076,2023-10-31T16:08:52.000Z,user_emp_002,mic_001,Loading_Dock,"Carlos: The quarterly results look promising. Priya: Yes, we�ve seen a 15% rise in sales compared to last month. Olivia: Great job team, this sets us up for a strong Q2. We discussed data-driven improvements, analyzed feedback from regional stores, and defined growth initiatives for upcoming weeks. The conversation also touched on automation pipelines, process scaling, and new client acquisitions.",7695.048,2,0.89,transcribed_text
+audio_0077,2023-10-31T16:08:59.000Z,user_emp_003,mic_002,Server_Room,"Ethan: Can you please send me the presentation file before the meeting starts? Daniel: Sure, uploading now. Meera: Excellent, we can include the new API metrics too. We went through the performance dashboard, reviewed key system alerts, and finalized QA documentation. The discussion highlighted process efficiency, reduced downtime, and enhanced code review structure.",7667.755,2,0.91,transcribed_text
+audio_0078,2023-10-31T16:09:06.000Z,user_emp_004,mic_000,Gym_Area_1,"Maya: I think we should consider implementing this feature in the next sprint. Raj: That�s a solid plan, aligns with customer feedback. Zara: Let�s validate the scope with QA. We reviewed sprint objectives, dependencies, and load testing outcomes. The dialogue centered on stability, scalability, and aligning feature rollout with design systems.",6527.837,1,0.88,transcribed_text
+audio_0079,2023-10-31T16:09:13.000Z,user_emp_005,mic_001,Outdoor_Entrance,"Sophia: Thank you for your hard work on this. Ethan: The team really appreciates your support. Arjun: Let�s continue maintaining this momentum. We analyzed productivity metrics, performance outcomes, and client satisfaction benchmarks. The discussion also covered collaboration tools, scheduling optimization, and progress reporting. (background noise: traffic)",6426.19,2,0.86,transcribed_text
+audio_0080,2023-10-31T16:09:20.000Z,user_emp_001,mic_002,Office_Floor_1_Zone_A,"Olivia: Let�s schedule a follow-up meeting next week to review progress. Priya: Sounds good, midweek works best. Leo: I�ll prepare an agenda and share it. We confirmed action items, monitored dependencies, and validated key deliverables. The team also emphasized structured sprint reviews and maintaining accountability through weekly updates.",8055.547,1,0.98,transcribed_text
+audio_0081,2023-10-31T16:09:27.000Z,user_emp_002,mic_000,Office_Floor_1_Zone_B,"Ava: The client feedback has been very positive overall. Daniel: They�re interested in expanding our partnership. Liam: Excellent, that�s a great growth signal. We documented post-delivery insights, planned feature upgrades, and analyzed retention metrics. The session also covered performance KPIs, feature utilization, and customer sentiment tracking.",7588.047,2,0.9,transcribed_text
+audio_0082,2023-10-31T16:09:34.000Z,user_emp_003,mic_001,Office_Floor_2_Zone_A,"Raj: I noticed some issues with the deployment. Meera: Yes, the API failed during edge cases. Carlos: Let�s fix it before production. We discussed error logging, monitoring tools, and rollback mechanisms. The review also included CI/CD improvements, integration testing, and automated alerts.",8294.862,3,0.95,transcribed_text
+audio_0083,2023-10-31T16:09:41.000Z,user_emp_004,mic_002,Conference_Room_101,"Olivia: Great presentation! Your analysis of the market trends was outstanding. Ethan: Thanks! I used the latest data from Q3 reports. Priya: That�ll help strengthen our marketing pitch. We evaluated regional performance metrics, competitor shifts, and new pricing strategies. The discussion included forecasting models, trend visualization, and campaign positioning.",6321.716,2,0.89,transcribed_text
+audio_0084,2023-10-31T16:09:48.000Z,user_emp_005,mic_000,Conference_Room_201,"Sophia: We need to reduce costs in this area. Liam: Agreed, maybe we can renegotiate vendor contracts. Maya: I�ll analyze our current spend breakdown. We reviewed financial reports, vendor SLAs, and identified budget optimization opportunities. The team also agreed on prioritizing automation for long-term efficiency.",8135.37,1,0.98,transcribed_text
+audio_0085,2023-10-31T16:09:55.000Z,user_emp_001,mic_001,Cafeteria,"Daniel: I�m impressed with the quality of your work. Arjun: Thanks, it�s been a team effort. Olivia: Let�s add this project to our success stories deck. We discussed documentation updates, design improvements, and shared learnings across teams. The focus was on fostering collaboration and ensuring knowledge transfer. (background noise: cafeteria)",9093.164,3,0.9,transcribed_text
+audio_0086,2023-10-31T16:10:02.000Z,user_emp_002,mic_002,Lobby,"Meera: Let�s brainstorm some ideas for the new marketing campaign. Ethan: How about leveraging user testimonials? Priya: That could enhance credibility. We explored creative messaging strategies, cross-platform distribution, and target segmentation. The group also discussed campaign metrics, audience testing, and budget planning.",7727.306,1,0.99,transcribed_text
+audio_0087,2023-10-31T16:10:09.000Z,user_emp_003,mic_000,Parking_Lot_A,"Arjun: The API integration is complete. Maya: Excellent! Testing starts tomorrow. Carlos: Let�s ensure regression cases are covered. We went over API response time, monitoring dashboards, and automation scripts. The review focused on scalability, request handling, and seamless cross-service interaction.",8601.825,3,0.97,transcribed_text
+audio_0088,2023-10-31T16:10:16.000Z,user_emp_004,mic_001,Warehouse_Zone_1,"Leo: I have some concerns about the timeline. Olivia: Let�s discuss alternatives with management. Liam: Agreed, we need buffer time. We revisited project milestones, critical paths, and delivery dependencies. The session emphasized proactive risk mitigation, communication flow, and stakeholder alignment.",6719.383,2,0.96,transcribed_text
+audio_0089,2023-10-31T16:10:23.000Z,user_emp_005,mic_002,Warehouse_Zone_2,"Sophia: Excellent job on the client call. Carlos: They were clearly impressed with the demo. Meera: Let�s send a summary deck. We consolidated client feedback, tracked follow-up actions, and aligned next steps. The review also emphasized relationship nurturing and proactive account communication.",8280.113,3,0.99,transcribed_text
+audio_0090,2023-10-31T16:10:30.000Z,user_emp_001,mic_000,Retail_Store_Main,"Priya: We should update our documentation to reflect these changes. Arjun: Noted, I�ll revise the pages tonight. Ethan: That�ll ensure compliance. We standardized content formats, improved tagging for faster access, and scheduled periodic documentation audits. The team also discussed onboarding updates and training material integration.",7299.217,2,0.86,transcribed_text
+audio_0091,2023-10-31T16:10:37.000Z,user_emp_002,mic_001,Retail_Store_Checkout,"Maya: The performance metrics look good. Olivia: We�re definitely on track for our quarterly goals. Liam: Fantastic! Let�s send the update. We reviewed sales data, customer conversion ratios, and weekly KPI reports. The team emphasized using dashboards for visibility and forecasting upcoming trends.",8873.807,1,0.91,transcribed_text
+audio_0092,2023-10-31T16:10:44.000Z,user_emp_003,mic_002,Kitchen_Area,"Aanya: Can you provide a detailed breakdown of the budget allocation? Raj: Absolutely, I�ll share it today. Zara: Perfect, that�ll guide procurement planning. We discussed budget transparency, cost forecasting, and long-term financial tracking. The group also reviewed expense analytics and fiscal governance.",8454.236,2,0.96,transcribed_text
+audio_0093,2023-10-31T16:10:51.000Z,user_emp_004,mic_000,Hallway_Section_1,"Ethan: I suggest we have a team meeting to align on priorities. Sophia: Good idea, that�ll keep things consistent. Arjun: I�ll handle the scheduling. We outlined project dependencies, reassigned subtasks, and reviewed accountability checkpoints. The focus remained on coordination and minimizing overlap.",9276.737,2,0.96,transcribed_text
+audio_0094,2023-10-31T16:10:58.000Z,user_emp_005,mic_001,Hallway_Section_2,"Liam: The system is performing better than expected. Carlos: That�s great progress! Maya: Let�s monitor metrics for one more week. We assessed performance improvements, reduced bug count, and validated system uptime. The discussion emphasized predictive monitoring and proactive alerts.",9654.974,1,0.98,transcribed_text
+audio_0095,2023-10-31T16:11:05.000Z,user_emp_001,mic_002,Restroom_Floor_1,"Olivia: We need to improve our communication process. Daniel: Agreed, misalignments caused delays. Aanya: Let�s propose a shared update channel. We identified bottlenecks, refined workflow documentation, and created a cross-functional communication board. The discussion also included feedback loops and reporting cadence.",7358.661,2,0.9,transcribed_text
+audio_0096,2023-10-31T16:11:12.000Z,user_emp_002,mic_000,Loading_Dock,"Meera: Thank you for taking the initiative on this project. Priya: Your leadership has been invaluable. Ethan: Absolutely, we hit our milestones because of that direction. We reviewed project impact, recognition initiatives, and best practices for scaling leadership efforts across teams.",9531.304,2,0.85,transcribed_text
+audio_0097,2023-10-31T16:11:19.000Z,user_emp_003,mic_001,Server_Room,"Arjun: I have a few suggestions to optimize the current workflow. Carlos: Go ahead, let�s hear them. Olivia: Automation might help simplify processes. We documented suggestions, ranked them by impact, and proposed sprint-level experiments. The conversation focused on reducing manual overhead and improving predictability.",9413.398,2,0.86,transcribed_text
+audio_0098,2023-10-31T16:11:26.000Z,user_emp_004,mic_002,Gym_Area_1,"Maya: The customer feedback indicates we need some adjustments. Liam: Let�s prioritize the most frequent requests. Raj: I�ll create a feedback dashboard. We reviewed support tickets, usability data, and top-reported issues. The team also proposed immediate fixes and monitored impact metrics.",6017.856,2,0.86,transcribed_text
+audio_0099,2023-10-31T16:11:33.000Z,user_emp_005,mic_000,Outdoor_Entrance,"Ethan: Let me know if you need any additional resources. Aanya: Will do! Priya: Thanks, that really helps. We discussed bandwidth management, cross-team resourcing, and onboarding temporary contributors. The meeting also focused on scheduling, dependency tracking, and role clarity. (background noise: AC hum)",9015.909,2,0.88,transcribed_text
+audio_0100,2023-10-31T16:11:40.000Z,user_emp_001,mic_001,Office_Floor_1_Zone_A,"Ava: Good morning, how are you doing today? Liam: Doing great, thanks! Let�s review the project timeline and identify any blockers. Priya: Perfect, I�ll update the task tracker. We walked through the milestone chart, adjusted sprint allocations, and defined QA checkpoints. The meeting also focused on improving inter-team communication and weekly progress updates. (background noise: office chatter)",9530.478,3,0.93,transcribed_text
+audio_0101,2023-10-31T16:11:47.000Z,user_emp_002,mic_002,Office_Floor_1_Zone_B,"Noah: The quarterly results look promising. Sophia: Yes, sales are up 15% from last month. Raj: That�s excellent progress, let�s review the regional performance breakdown. We analyzed financial KPIs, client retention metrics, and discussed upcoming promotional initiatives. The team also explored opportunities for cross-selling and resource planning.",9034.877,1,0.92,transcribed_text
+audio_0102,2023-10-31T16:11:54.000Z,user_emp_003,mic_000,Office_Floor_2_Zone_A,"Ethan: Can you please send me the presentation file before the meeting starts? Aanya: Sure, I�ll share it via Slack. Maya: Great, that�ll give everyone time to review. We checked all deck updates, verified data charts, and finalized discussion points. The focus was on clarity, narrative structure, and visual consistency for stakeholder presentation.",8071.985,1,0.92,transcribed_text
+audio_0103,2023-10-31T16:12:01.000Z,user_emp_004,mic_001,Conference_Room_101,"Priya: I think we should consider implementing this feature in the next sprint. Daniel: Agreed, the demand has been growing steadily. Arjun: Let�s evaluate effort estimation with engineering. We reviewed scope documents, dependencies, and alignment with design objectives. The discussion emphasized sprint planning efficiency and iteration feedback loops.",9540.621,3,0.97,transcribed_text
+audio_0104,2023-10-31T16:12:08.000Z,user_emp_005,mic_002,Conference_Room_201,"Olivia: Thank you for your hard work on this. Liam: The team really appreciates your leadership. Raj: It�s been great collaborating on this sprint. We highlighted performance achievements, shared best practices, and identified scaling opportunities. The group also discussed continuous improvement methods and productivity optimization.",7307.979,2,0.89,transcribed_text
+audio_0105,2023-10-31T16:12:15.000Z,user_emp_001,mic_000,Cafeteria,"Ethan: Let�s schedule a follow-up meeting next week to review progress. Meera: Sounds good, Tuesday works for me. Maya: I�ll book the conference room. We set the agenda for updates, feedback review, and backlog refinement. The conversation also included status tracking, time allocation, and next milestone delivery.",9399.502,2,0.96,transcribed_text
+audio_0106,2023-10-31T16:12:22.000Z,user_emp_002,mic_001,Lobby,"Aanya: The client feedback has been very positive overall. Carlos: They want to expand our partnership to include additional modules. Olivia: Great news � we�ll need to prepare a proposal draft. We analyzed client satisfaction scores, retention metrics, and scalability requirements. The team also discussed contract renewals and support enhancements.",7711.391,1,0.86,transcribed_text
+audio_0107,2023-10-31T16:12:29.000Z,user_emp_003,mic_002,Parking_Lot_A,"Daniel: I noticed some issues with the deployment. Arjun: Yes, certain endpoints are failing intermittently. Priya: Let�s fix those and redeploy. We reviewed log analytics, identified error patterns, and proposed quick fixes. The session also focused on improving CI/CD resilience and real-time monitoring alerts.",8379.473,1,0.93,transcribed_text
+audio_0108,2023-10-31T16:12:36.000Z,user_emp_004,mic_000,Warehouse_Zone_1,"Sophia: Great presentation! Your analysis of the market trends was very insightful. Liam: Thank you! I�ll include competitor benchmarks next time. Meera: That�ll make the report even stronger. We discussed trend visualizations, predictive analytics, and regional insights for future campaigns. The meeting also touched upon design consistency and automation of report generation.",8088.001,1,0.88,transcribed_text
+audio_0109,2023-10-31T16:12:43.000Z,user_emp_005,mic_001,Warehouse_Zone_2,"Carlos: We need to reduce costs in this area. Maya: Maybe we can consolidate vendor contracts. Raj: I�ll analyze our recent procurement data. We went through spending reports, negotiated vendor terms, and planned cost optimization. The review also discussed efficiency improvements and vendor performance KPIs.",6559.845,3,0.95,transcribed_text
+audio_0110,2023-10-31T16:12:50.000Z,user_emp_001,mic_002,Retail_Store_Main,"Olivia: I�m impressed with the quality of your work. Ethan: Thanks! The consistency this quarter is excellent. Aanya: Let�s showcase this in our next leadership update. We reflected on operational efficiency, process adherence, and customer satisfaction outcomes. The discussion included mentorship initiatives and recognition plans.",7799.299,3,0.88,transcribed_text
+audio_0111,2023-10-31T16:12:57.000Z,user_emp_002,mic_000,Retail_Store_Checkout,"Priya: Let�s brainstorm some ideas for the new marketing campaign. Daniel: Maybe focus on personalized engagement. Zara: I�ll gather competitor examples. We discussed creative copywriting, A/B testing, and campaign launch schedules. The team also reviewed media spend and content optimization strategies. (background noise: ambient chatter)",6816.42,1,0.99,transcribed_text
+audio_0112,2023-10-31T16:13:04.000Z,user_emp_003,mic_001,Kitchen_Area,"Raj: The API integration is complete. Olivia: That�s great! Testing starts tomorrow. Ethan: Let�s confirm the validation matrix. We validated test cases, checked endpoints, and ensured logging coverage. The group also discussed scalability planning, request throttling, and performance under load.",9441.724,3,0.95,transcribed_text
+audio_0113,2023-10-31T16:13:11.000Z,user_emp_004,mic_002,Hallway_Section_1,"Maya: I have some concerns about the timeline. Arjun: Understood � let�s re-evaluate sprint estimates. Liam: I�ll coordinate with the product manager. We analyzed delay risks, reviewed dependencies, and proposed adjusted completion targets. The conversation focused on time management, resource allocation, and internal communication.",9047.403,2,0.94,transcribed_text
+audio_0114,2023-10-31T16:13:18.000Z,user_emp_005,mic_000,Hallway_Section_2,"Meera: Excellent job on the client call. Carlos: They seemed genuinely satisfied with your explanation. Aanya: Let�s send them a recap summary. We discussed follow-up notes, success metrics, and future collaboration ideas. The discussion also covered presentation polish and relationship management.",9997.479,2,0.94,transcribed_text
+audio_0115,2023-10-31T16:13:25.000Z,user_emp_001,mic_001,Restroom_Floor_1,"Ethan: We should update our documentation to reflect these changes. Raj: Agreed � I�ll assign updates today. Olivia: Let�s also include new API references. We audited outdated sections, reformatted style guides, and improved internal linking. The team also proposed automated doc verification scripts.",8520.548,3,0.89,transcribed_text
+audio_0116,2023-10-31T16:13:32.000Z,user_emp_002,mic_002,Loading_Dock,"Arjun: The performance metrics look good. Sophia: We�re on track to exceed our targets. Priya: Let�s visualize this data in dashboards. We evaluated KPIs, discussed predictive reporting, and finalized new success indicators. The meeting also highlighted data-driven decision-making and process transparency.",7798.723,3,0.85,transcribed_text
+audio_0117,2023-10-31T16:13:39.000Z,user_emp_003,mic_000,Server_Room,"Liam: Can you provide a detailed breakdown of the budget allocation? Aanya: Yes, I�ll finalize that today. Carlos: Let�s include vendor-based segregation. We reviewed cost summaries, analyzed expenditure charts, and created visual breakdowns for reporting. The review emphasized accountability, documentation, and long-term fiscal efficiency.",7855.348,1,0.93,transcribed_text
+audio_0118,2023-10-31T16:13:46.000Z,user_emp_004,mic_001,Gym_Area_1,"Olivia: I suggest we have a team meeting to align on the priorities. Daniel: Excellent � I�ll coordinate schedules. Raj: We can finalize key deliverables. We created an agenda outlining project dependencies, sprint themes, and role responsibilities. The conversation also covered ownership clarity and alignment metrics.",6932.725,3,0.91,transcribed_text
+audio_0119,2023-10-31T16:13:53.000Z,user_emp_005,mic_002,Outdoor_Entrance,"Sophia: The system is performing better than expected. Ethan: No issues have been reported this week. Meera: That�s encouraging � let�s keep monitoring. We tracked uptime metrics, checked for anomaly alerts, and planned preventive maintenance. The team also emphasized observability improvements and automated recovery actions. (background noise: AC hum)",8308.214,3,0.99,transcribed_text
+audio_0120,2023-10-31T16:14:00.000Z,user_emp_001,mic_000,Office_Floor_1_Zone_A,"Priya: We need to improve our communication process. Liam: Yes, async updates might help. Maya: Let�s establish a structured feedback loop. We identified communication gaps, standardized daily stand-ups, and implemented cross-functional reporting. The meeting concluded with timeline synchronization plans and shared dashboards.",9367.069,3,0.9,transcribed_text
+audio_0121,2023-10-31T16:14:07.000Z,user_emp_002,mic_001,Office_Floor_1_Zone_B,"Raj: Thank you for taking the initiative on this project. Aanya: Your leadership has been invaluable. Olivia: Truly appreciate your direction. We highlighted key wins, discussed mentorship initiatives, and aligned strategies for scaling similar efforts. The focus was on collaboration, performance, and organizational learning.",9997.09,2,0.98,transcribed_text
+audio_0122,2023-10-31T16:14:14.000Z,user_emp_003,mic_002,Office_Floor_2_Zone_A,"Ethan: I have a few suggestions to optimize the workflow. Sophia: Go ahead, let�s hear them. Raj: Introducing automation could improve turnaround. We reviewed process bottlenecks, tool integration, and defined efficiency KPIs. The group also agreed to pilot changes in the next sprint.",6217.351,1,0.88,transcribed_text
+audio_0123,2023-10-31T16:14:21.000Z,user_emp_004,mic_000,Conference_Room_101,"Carlos: The customer feedback indicates we need to make some adjustments. Olivia: Yes, especially around accessibility features. Maya: I�ll coordinate with UX for revisions. We documented improvement points, tested navigation patterns, and created a follow-up feedback plan. The discussion focused on inclusivity and user experience consistency.",6613.54,3,0.9,transcribed_text
+audio_0124,2023-10-31T16:14:28.000Z,user_emp_005,mic_001,Conference_Room_201,"Liam: Let me know if you need any additional resources for this task. Aanya: Thanks! That�ll really help. Raj: I�ll request more bandwidth from the ops team. We reviewed project requirements, capacity charts, and proposed backup staffing options. The discussion also included workload balancing and mentoring support.",9196.535,2,0.97,transcribed_text
+audio_0125,2023-10-31T16:14:35.000Z,user_emp_001,mic_002,Cafeteria,"Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Let�s go over the project timeline. Priya: Perfect, we can finalize milestones today. The discussion focused on risk assessment, aligning sprint deliverables, and improving inter-department coordination. The team also emphasized communication transparency and setting realistic deadlines. (background noise: cafeteria chatter)",6523.089,3,0.88,transcribed_text
+audio_0126,2023-10-31T16:14:42.000Z,user_emp_002,mic_000,Lobby,"Daniel: The quarterly results look promising. Meera: Yes, our sales grew 15% since last month. Arjun: That�s great progress � we should send the report to leadership. We reviewed regional performance, forecasted next quarter targets, and discussed improving conversion funnels. The team also evaluated lead response time and client engagement metrics.",7393.419,3,0.96,transcribed_text
+audio_0127,2023-10-31T16:14:49.000Z,user_emp_003,mic_001,Parking_Lot_A,"Sophia: Can you please send me the presentation file before the meeting starts? Raj: Sure, uploading it now. Maya: Thanks! I�ll review the visuals once it�s ready. We discussed file structure consistency, slide hierarchy, and the flow of storytelling. The team emphasized concise data summaries and visual readability for executives.",6907.441,2,0.95,transcribed_text
+audio_0128,2023-10-31T16:14:56.000Z,user_emp_004,mic_002,Warehouse_Zone_1,"Ethan: I think we should consider implementing this feature in the next sprint. Olivia: Agreed, customers have been requesting it. Liam: Let�s validate technical feasibility first. We analyzed backlog prioritization, aligned dependencies, and redefined development milestones. The meeting also covered code review efficiency and release validation.",6306.508,3,0.97,transcribed_text
+audio_0129,2023-10-31T16:15:03.000Z,user_emp_005,mic_000,Warehouse_Zone_2,"Arjun: Thank you for your hard work on this. Meera: The team really appreciates your contribution. Carlos: Let�s highlight this in the retrospective. We reviewed feature completion rates, QA metrics, and delivery accuracy. The discussion also emphasized celebrating small wins and maintaining high collaboration morale.",6487.504,2,0.93,transcribed_text
+audio_0130,2023-10-31T16:15:10.000Z,user_emp_001,mic_001,Retail_Store_Main,"Priya: Let�s schedule a follow-up meeting next week to review the progress. Ethan: Wednesday works for me. Sophia: Perfect, I�ll send a calendar invite. We identified key areas for progress tracking, delivery timelines, and action ownership. The meeting also covered bottleneck management and milestone validation.",7224.612,2,0.87,transcribed_text
+audio_0131,2023-10-31T16:15:17.000Z,user_emp_002,mic_002,Retail_Store_Checkout,"Olivia: The client feedback has been very positive overall. Liam: They want to expand our partnership. Maya: That�s a great opportunity � let�s propose value add-ons. We reviewed NPS data, renewal opportunities, and upcoming service enhancements. The team also focused on customer retention and success enablement.",9991.651,2,0.9,transcribed_text
+audio_0132,2023-10-31T16:15:24.000Z,user_emp_003,mic_000,Kitchen_Area,"Daniel: I noticed some issues with the deployment. Aanya: Yes, certain components failed during validation. Arjun: Let�s fix and rerun QA tonight. We performed error trace analysis, regression testing, and version control checks. The conversation included automation coverage and release notes optimization.",6601.344,3,0.98,transcribed_text
+audio_0133,2023-10-31T16:15:31.000Z,user_emp_004,mic_001,Hallway_Section_1,"Raj: Great presentation! Your analysis of the market trends was very insightful. Meera: Thanks, I included competitive benchmarks. Ethan: Perfect � that�ll strengthen our pitch. We discussed data visualization methods, industry trend mapping, and future market forecasting. The team also reviewed audience engagement results and visual clarity.",8053.18,1,0.87,transcribed_text
+audio_0134,2023-10-31T16:15:38.000Z,user_emp_005,mic_002,Hallway_Section_2,"Olivia: We need to reduce costs in this area. Liam: Maybe consolidate vendor contracts. Carlos: I�ll review the last quarter�s spend report. We identified redundant services, negotiated vendor pricing, and prioritized cost-saving automation. The discussion focused on financial optimization and supply-chain efficiency.",9535.261,3,0.87,transcribed_text
+audio_0135,2023-10-31T16:15:45.000Z,user_emp_001,mic_000,Restroom_Floor_1,"Maya: I�m impressed with the quality of your work. Ethan: Thanks! I made sure we met all QA criteria. Priya: Excellent attention to detail. We reviewed quality control frameworks, audit standards, and continuous improvement loops. The session highlighted process maturity and proactive testing coverage.",6651.09,2,0.99,transcribed_text
+audio_0136,2023-10-31T16:15:52.000Z,user_emp_002,mic_001,Loading_Dock,"Arjun: Let�s brainstorm some ideas for the new marketing campaign. Meera: How about a seasonal theme? Raj: I�ll gather trend data for creatives. We discussed audience segmentation, social strategy, and ad placement options. The review also included A/B testing timelines and content freshness metrics.",7395.356,2,0.93,transcribed_text
+audio_0137,2023-10-31T16:15:59.000Z,user_emp_003,mic_002,Server_Room,"Liam: The API integration is complete. Olivia: Great! Testing should start tomorrow. Carlos: Let�s also add load-testing scripts. We validated request latencies, verified token authentication, and benchmarked system throughput. The team aligned on scalability, monitoring alerts, and deployment automation.",9186.425,2,0.95,transcribed_text
+audio_0138,2023-10-31T16:16:06.000Z,user_emp_004,mic_000,Gym_Area_1,"Daniel: I have some concerns about the timeline. Maya: Let�s recheck dependencies. Raj: We might need one extra sprint. We reviewed blockers, backlog weightage, and dependency mapping. The discussion focused on cross-team coordination, estimating resource utilization, and mitigating delivery risks.",8679.13,1,0.93,transcribed_text
+audio_0139,2023-10-31T16:16:13.000Z,user_emp_005,mic_001,Outdoor_Entrance,"Aanya: Excellent job on the client call. Sophia: They seemed very satisfied with your presentation. Liam: Let�s send them the final proposal today. We outlined the next steps, added follow-up actions, and defined escalation points. The meeting also discussed future expansion opportunities. (background noise: outdoor traffic)",7004.283,1,0.88,transcribed_text
+audio_0140,2023-10-31T16:16:20.000Z,user_emp_001,mic_002,Office_Floor_1_Zone_A,"Carlos: We should update our documentation to reflect these changes. Ethan: Agreed, version 3.1 needs sync. Priya: I�ll coordinate with tech writers. We updated system references, API endpoints, and release notes. The discussion also covered doc automation tools and internal audit requirements.",9518.56,2,0.94,transcribed_text
+audio_0141,2023-10-31T16:16:27.000Z,user_emp_002,mic_000,Office_Floor_1_Zone_B,"Olivia: The performance metrics look good. Daniel: We�re on track for quarterly goals. Meera: Excellent � let�s add them to the dashboard. We reviewed KPIs, analytics trends, and success measures. The group discussed integrating automated reporting into daily stand-ups.",6442.228,3,0.86,transcribed_text
+audio_0142,2023-10-31T16:16:34.000Z,user_emp_003,mic_001,Office_Floor_2_Zone_A,"Raj: Can you provide a detailed breakdown of the budget allocation? Sophia: Sure, I�ll update the sheet today. Aanya: That�ll help with next quarter planning. We reviewed expenditure reports, forecast adjustments, and fiscal accountability. The team also discussed cost rationalization and resource efficiency.",8844.792,2,0.96,transcribed_text
+audio_0143,2023-10-31T16:16:41.000Z,user_emp_004,mic_002,Conference_Room_101,"Liam: I suggest we have a team meeting to align on priorities. Maya: Yes, we should lock goals early. Olivia: I�ll draft the agenda. We discussed sprint scope, ownership roles, and quality targets. The team also focused on balancing workload and improving delivery predictability.",7338.512,2,0.88,transcribed_text
+audio_0144,2023-10-31T16:16:48.000Z,user_emp_005,mic_000,Conference_Room_201,"Carlos: The system is performing better than expected. Aanya: No major bugs reported? Raj: None so far � stability looks solid. We analyzed uptime metrics, monitored system logs, and identified redundancy improvements. The discussion centered on maintaining performance baselines.",6504.819,1,0.86,transcribed_text
+audio_0145,2023-10-31T16:16:55.000Z,user_emp_001,mic_001,Cafeteria,"Priya: We need to improve our communication process. Ethan: I agree, there�s been confusion around updates. Meera: Let�s standardize check-ins twice weekly. We reviewed reporting cadence, alignment meetings, and document tracking. The group also discussed tool integration and collaboration hygiene.",8480.714,3,0.93,transcribed_text
+audio_0146,2023-10-31T16:17:02.000Z,user_emp_002,mic_002,Lobby,"Liam: Thank you for taking the initiative on this project. Olivia: Your leadership made a huge impact. Aanya: Truly inspiring work. We reflected on success metrics, documented learnings, and shared improvement ideas. The discussion included scaling this initiative across future projects.",6863.429,3,0.99,transcribed_text
+audio_0147,2023-10-31T16:17:09.000Z,user_emp_003,mic_000,Parking_Lot_A,"Raj: I have a few suggestions to optimize the current workflow. Daniel: Go ahead, let�s hear them. Priya: Automation would definitely help. We evaluated task redundancies, mapped manual effort, and proposed improvement strategies. The team finalized pilot implementation for the next sprint.",6859.279,3,0.99,transcribed_text
+audio_0148,2023-10-31T16:17:16.000Z,user_emp_004,mic_001,Warehouse_Zone_1,"Sophia: The customer feedback indicates we need to make some adjustments. Arjun: Let�s categorize by urgency. Meera: I�ll prepare a feedback matrix. We discussed product refinements, usability scoring, and communication strategies. The focus was on faster iteration and continuous enhancement.",6642.272,2,0.97,transcribed_text
+audio_0149,2023-10-31T16:17:23.000Z,user_emp_005,mic_002,Warehouse_Zone_2,"Carlos: Let me know if you need any additional resources for this task. Olivia: Thanks, that�ll be helpful. Maya: We might need QA support. We identified workload balance, reallocation options, and peer assistance programs. The meeting concluded with resource optimization goals. (background noise: light office hum)",8233.517,3,0.94,transcribed_text
+audio_0150,2023-10-31T16:17:30.000Z,user_emp_001,mic_000,Retail_Store_Main,"Ava: Good morning, how are you doing today? Liam: Doing well, thanks! Let�s walk through the project timeline together. Sophia: Perfect � we can validate pending deliverables and assign ownership. We analyzed schedule dependencies, verified milestones, and aligned with product release goals. The discussion emphasized accountability, proactive communication, and deadline tracking.",6247.123,1,0.93,transcribed_text
+audio_0151,2023-10-31T16:17:37.000Z,user_emp_002,mic_001,Retail_Store_Checkout,"Raj: The quarterly results look promising. Olivia: Yes, sales are up 15% from last month! Ethan: Great job, team � this momentum is fantastic. We discussed sales attribution, customer engagement metrics, and promotional strategy alignment. The meeting concluded with regional performance insights and plans for scaling the campaign.",9361.588,2,0.94,transcribed_text
+audio_0152,2023-10-31T16:17:44.000Z,user_emp_003,mic_002,Kitchen_Area,"Priya: Can you please send me the presentation file before the meeting starts? Aanya: Of course, I�ll share it on Teams. Daniel: Make sure to include the updated charts. We reviewed presentation flow, visual consistency, and messaging clarity. The conversation focused on aligning slides with KPIs and streamlining executive summaries. (background noise: faint kitchen hum)",7901.525,1,0.9,transcribed_text
+audio_0153,2023-10-31T16:17:51.000Z,user_emp_004,mic_000,Hallway_Section_1,"Meera: I think we should consider implementing this feature in the next sprint. Carlos: That�s a good idea; users have been requesting it. Maya: Let�s finalize the technical design today. We discussed feasibility testing, effort estimation, and cross-functional dependencies. The session also covered QA readiness and post-deployment tracking.",8344.403,1,0.92,transcribed_text
+audio_0154,2023-10-31T16:17:58.000Z,user_emp_005,mic_001,Hallway_Section_2,"Olivia: Thank you for your hard work on this. Ethan: Appreciate it � the results speak for themselves. Priya: Let�s document the lessons learned. We reviewed sprint retrospectives, evaluated improvements, and created follow-up tasks for the next cycle. The discussion highlighted performance metrics and collaboration wins.",8636.053,3,0.85,transcribed_text
+audio_0155,2023-10-31T16:18:05.000Z,user_emp_001,mic_002,Restroom_Floor_1,"Daniel: Let�s schedule a follow-up meeting next week to review progress. Aanya: Sounds good � midweek works for me. Raj: I�ll set up the invite. We outlined next-step ownership, confirmed dependencies, and verified milestone completion. The focus was on closing feedback loops and measuring workflow impact.",7753.16,1,0.85,transcribed_text
+audio_0156,2023-10-31T16:18:12.000Z,user_emp_002,mic_000,Loading_Dock,"Ethan: The client feedback has been very positive overall. Sophia: Yes, they want to extend the partnership for another quarter. Liam: Fantastic, we�ll prepare the renewal proposal. We reviewed customer satisfaction data, ROI analysis, and engagement roadmap. The conversation also included performance targets and expansion timelines.",8049.094,3,0.96,transcribed_text
+audio_0157,2023-10-31T16:18:19.000Z,user_emp_003,mic_001,Server_Room,"Arjun: I noticed some issues with the deployment. Maya: Right, there were errors in the staging logs. Carlos: Let�s debug and push a hotfix. We walked through API call traces, identified bottlenecks, and optimized caching strategies. The meeting concluded with release notes updates and QA verification.",6853.506,2,0.86,transcribed_text
+audio_0158,2023-10-31T16:18:26.000Z,user_emp_004,mic_002,Gym_Area_1,"Priya: Great presentation! Your analysis of the market trends was excellent. Liam: Thanks � I�ll incorporate additional competitive data next time. Olivia: Perfect, that�ll help our next pitch. We analyzed industry forecasts, demand drivers, and performance variance. The conversation covered visualization improvements and report automation.",7755.071,3,0.92,transcribed_text
+audio_0159,2023-10-31T16:18:33.000Z,user_emp_005,mic_000,Outdoor_Entrance,"Ethan: We need to reduce costs in this area. Raj: Agreed, we can review vendor contracts and bulk pricing. Meera: I�ll pull the expense sheet from last quarter. We analyzed cost optimization, consolidated service vendors, and identified automation opportunities. The session emphasized long-term financial efficiency and risk control. (background noise: outdoor wind)",9785.078,1,0.87,transcribed_text
+audio_0160,2023-10-31T16:18:40.000Z,user_emp_001,mic_001,Office_Floor_1_Zone_A,"Aanya: I�m impressed with the quality of your work. Sophia: Thank you! It�s been a collective effort. Carlos: Let�s include this in the quarterly highlight report. We reviewed task efficiency metrics, knowledge-sharing impact, and overall productivity scores. The discussion focused on replicating successful processes across teams.",8736.448,1,0.96,transcribed_text
+audio_0161,2023-10-31T16:18:47.000Z,user_emp_002,mic_002,Office_Floor_1_Zone_B,"Olivia: Let�s brainstorm some ideas for the new marketing campaign. Liam: How about highlighting user success stories? Maya: That�s a strong angle � I�ll prepare drafts. We discussed creative concepts, media channels, and ad copy variations. The team also aligned on launch timing and performance indicators.",6452.109,3,0.95,transcribed_text
+audio_0162,2023-10-31T16:18:54.000Z,user_emp_003,mic_000,Office_Floor_2_Zone_A,"Daniel: The API integration is complete. Meera: Excellent! We�ll start testing tomorrow. Raj: Let�s also stress-test for scalability. We validated endpoints, simulated heavy load, and captured latency data. The meeting centered on automation coverage, CI/CD improvements, and post-release tracking.",8150.706,1,0.93,transcribed_text
+audio_0163,2023-10-31T16:19:01.000Z,user_emp_004,mic_001,Conference_Room_101,"Ethan: I have some concerns about the timeline. Priya: Let�s assess where the delays are happening. Carlos: We may need to add one sprint buffer. We examined task dependencies, backlog re-prioritization, and testing delays. The conversation also covered improved coordination with the design and QA teams.",8031.908,3,0.94,transcribed_text
+audio_0164,2023-10-31T16:19:08.000Z,user_emp_005,mic_002,Conference_Room_201,"Olivia: Excellent job on the client call. Liam: Thank you � they seemed genuinely happy with our roadmap. Maya: Let�s document follow-ups and deliverables. We recapped client feedback, refined post-meeting actions, and finalized ownership responsibilities. The discussion emphasized account growth and trust-building. (background noise: light echo)",7551.248,1,0.87,transcribed_text
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
